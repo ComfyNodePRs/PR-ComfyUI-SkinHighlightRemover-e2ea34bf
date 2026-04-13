@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-skin-highlight-remover"
+description = "ComfyUI node that removes skin highlights (specular shine) from anime/realistic character images using blur-brush style processing with AI face exclusion and lineart protection."
+version = "1.0.0"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/ComfyUI_SkinHighlightRemover"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Skin Highlight Remover"
+Icon = ""
